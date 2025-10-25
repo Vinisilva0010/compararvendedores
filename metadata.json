@@ -1,0 +1,5 @@
+{
+  "name": "Zanvexis App de Cotação Rápida",
+  "description": "A practical web application to compare prices and details from up to 5 suppliers for a product or service, with an option to export the comparison summary for decision-making.",
+  "requestFramePermissions": []
+}
